@@ -5,7 +5,7 @@
 /*Home Page*/
 body.home {
     margin: 0;
-    background-color: #101A14;
+    background-color: #101a14;
     color: #edf4ea;
     font-family: "Inter";
 }
@@ -53,7 +53,7 @@ body.home {
 
 .home nav a:hover {
     background-color: #bdceb9;
-    color: #101A14;
+    color: #101a14;
 }
 
 .hero {
@@ -63,7 +63,7 @@ body.home {
     border: 2px solid #3a5540;
     border-radius: 0 0 12px 12px;
     border-top: none;
-    background-image: linear-gradient(to right, #101a14 0%, rgba(16,26,20,0.95) 30%, rgba(16,26,20,0.5) 65%, rgba(16,26,20,0.1) 100%), url('hero_background_image.png');
+    background-image: url('../Image/hero_background_image.png');
     background-position: 70% center;
     background-size: cover;
 }
@@ -148,12 +148,12 @@ body.home {
 
 .home button {
     background-color: #acd28b;
-    color: #101A14;
+    color: #101a14;
     font-family: "Poppins";
 }
 
 .home button:hover {
-    background-color: #637952;
+    background-color: #c7e6a6;
 }
 
 .home footer {
