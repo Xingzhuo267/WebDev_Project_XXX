@@ -31,21 +31,12 @@ body.home {
     padding: 0 2rem;
 }
 
-.home header nav::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 2rem;
-    right: 2rem;
-    height: 2px;
-    background-color: #3a5540;
-}
-
 .home header p {
     margin: 0 auto 0 0;
 }
 
 .home header a {
+    transition: background-color 0.3s ease, color 1s ease;
     color: #bdceb9;
     text-decoration: none;
     font-family: "Poppins";
@@ -54,6 +45,16 @@ body.home {
 .home nav a:hover {
     background-color: #bdceb9;
     color: #101a14;
+}
+
+.home header nav::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 2rem;
+    right: 2rem;
+    height: 2px;
+    background-color: #3a5540;
 }
 
 .hero {
@@ -101,6 +102,10 @@ body.home {
     color: #acd28b;
 }
 
+.hero a:hover {
+    color:#99ff41
+}
+
 .recommendation {
     padding: 2rem 4rem;
     margin: 2rem auto;
@@ -111,7 +116,6 @@ body.home {
 .recommendation ul {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(2, minmax(0, 1fr));
     gap: 1.5rem;
     margin: 0;
     padding: 0;
@@ -147,13 +151,14 @@ body.home {
 }
 
 .home button {
+    transition: background-color 0.3s ease;
     background-color: #acd28b;
     color: #101a14;
     font-family: "Poppins";
 }
 
 .home button:hover {
-    background-color: #c7e6a6;
+    background-color: #99ff41;
 }
 
 .home footer {
@@ -161,6 +166,7 @@ body.home {
 }
 
 .home footer a {
+    transition: background-color 0.3s ease, color 1s ease;
     color: #bdceb9;
     text-decoration: none;
     font-family: "Poppins";
@@ -170,6 +176,37 @@ body.home {
     background-color: #bdceb9;
     color: #101A14;
 }
+
+
+/*media queries*/
+/* Extra small device (phones 600px and down) */
+@media only screen and (max-width: 600px) {
+    .home head nav {
+        gap: 1rem;
+        padding: 0 1rem;
+    }
+
+    .hero {
+        background-position: 25% center;
+        background-size: cover;
+        padding: 2rem 1.5rem; 
+    }
+
+    .hero-title {
+        font-size: clamp(2.5rem, 10vw, 3rem);
+    }
+
+    .recommendation {
+        padding: 1.5rem 1rem;
+    }
+
+    .recommendation ul {
+        grid-template-columns: 1fr;
+        gap: 1rem
+    }
+}
+
+
 
 /* About Page*/
 body.about {
