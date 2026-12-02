@@ -181,9 +181,17 @@ body.home {
 /*media queries*/
 /* Extra small device (phones 600px and down) */
 @media only screen and (max-width: 600px) {
-    .home head nav {
+    .home header nav {
+        flex-wrap: wrap;
+        justify-content: center;
         gap: 1rem;
         padding: 0 1rem;
+    }
+
+    .home header p {
+        flex-basis: 100%;
+        margin: 0;
+        text-align: center;
     }
 
     .hero {
@@ -215,18 +223,30 @@ body.about {
     font-family: "Nunito";
 }
 
-.about h1 {
-    color: #2f6f9e;
-    text-align: center;
-    font-family: "Quicksand";
+.container {
+    width: min(100% - 2rem, 1200px);
+    margin-inline: auto;
 }
 
-.about h2 {
-    color: #4a8ac5;
-    font-family: "Quicksand";
+.about header {
+    margin-bottom: 0;
+}
+
+.about header nav {
+    display: flex;
+    position: relative;
+    align-items: center;
+    gap: 2rem;
+    min-height: 4rem;
+    padding: 0 2rem;
+}
+
+.about header p {
+    margin: 0 auto 0 0;
 }
 
 .about nav a {
+    transition: background-color 0.3s ease, color 1s ease;
     color: #7a4a9e;
     text-decoration: none;
     font-family: "Quicksand";
@@ -238,7 +258,109 @@ body.about {
 
 }
 
+.about h1 {
+    color: #2f6f9e;
+    text-align: center;
+    font-family: "Quicksand";
+}
+
+.about h2 {
+    color: #4a8ac5;
+    font-family: "Quicksand";
+}
+
+.about footer {
+    margin-top: auto;
+    text-align: center;
+}
+
 .about footer a {
+    transition: background-color 0.3s ease, color 1s ease;
     color: #7a4a9e;
     text-decoration: none;
+    font-family: "Quicksand";
+}
+
+.about footer a:hover {
+    background-color: #7a4a9e;
+    color: #ffffff;
+
+}
+
+/* Contact Page */
+body.contact {
+    margin: 0;
+    background-color: #101a14;
+    color: #edf4ea;
+    font-family: "Inter";
+}
+
+.container {
+    width: min(100% - 2rem, 1200px);
+    margin-inline: auto;
+}
+
+.contact header {
+    border: 2px solid #3a5540;
+    border-radius: 12px 12px 0 0;
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.contact header nav {
+    display: flex;
+    position: relative;
+    align-items: center;
+    gap: 2rem;
+    min-height: 4rem;
+    padding: 0 2rem;
+}
+
+.contact header p {
+    margin: 0 auto 0 0;
+}
+
+.contact header a {
+    transition: background-color 0.3s ease, color 1s ease;
+    color: #bdceb9;
+    text-decoration: none;
+    font-family: "Poppins";
+}
+
+.contact nav a:hover {
+    background-color: #bdceb9;
+    color: #101a14;
+}
+
+.contact header nav::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 2rem;
+    right: 2rem;
+    height: 2px;
+    background-color: #3a5540;
+}
+
+.myForm {
+    min-height: clamp(560px, 70vh, 760px);
+    padding: 2rem 4rem;
+    margin: 0 auto 2rem;
+    border: 2px solid #3a5540;
+    border-radius: 0 0 12px 12px;
+    border-top: none;
+    background-image: url('../Image/hero_background_image.png');
+    background-position: 70% center;
+    background-size: cover;
+}
+
+.myForm input[type ="submit"] {
+    transition: background-color 0.3s ease, color 1s ease;
+    background-color: #acd28b;
+    color: #101a14;
+    font-family: "Poppins";
+}
+
+.myForm input[type ="submit"]:hover{
+    background-color: #99ff41;
 }
